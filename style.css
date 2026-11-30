@@ -1,18 +1,19 @@
 body {
-    background-color: #ffe0b2;
+    background: linear-gradient(90deg, #b71c1c, #c62828);
     font-family: Arial, sans-serif;
     max-width: 600px;
     margin: 0 auto;
     padding: 20px;
+    color: #fff3e0;
     text-align: center;
 }
 
 h1 {
-    color: #fff3e0;
+    color: white;
 }
 
 h2 {
-    color: #e65100;
+    color: white;
 }
 
 ul {
@@ -26,15 +27,16 @@ ul {
 li {
     background-color: white;
     padding: 12px;
+    color: #2b2b2b;
     margin-bottom: 12px;
     border-radius: 12px;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 2px 6px rgba(14, 13, 13, 0.35);
     flex: 1 1 200px;
 }
 
 .boton {
     display: inline-block;
-    background-color: #25d366;
+    background-color: #2e7d32;
     color: white;
     padding: 12px 24px;
     border-radius: 8px;
@@ -54,10 +56,11 @@ img {
 
 header,
 footer {
-    background-color: #c62828;
+    background-color: #2e7d32;
     color: white;
     padding: 16px;
     border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(17, 17, 17, 0.35);
 }
 
 footer {
