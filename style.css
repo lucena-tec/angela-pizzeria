@@ -1,5 +1,5 @@
 body {
-    background: linear-gradient(90deg, #b71c1c, #c62828);
+    background: linear-gradient(135deg, #b71c1c, #8B0000);
     font-family: Arial, sans-serif;
     max-width: 600px;
     margin: 0 auto;
@@ -39,6 +39,7 @@ li {
     background-color: #2e7d32;
     color: white;
     padding: 12px 24px;
+    border: 2px solid white;
     border-radius: 8px;
     text-decoration: none;
     font-weight: bold;
@@ -46,6 +47,7 @@ li {
 
 .boton-chico {
     padding: 8px 16px;
+    border: 2px solid black;
     font-size: 13px;
 }
 
@@ -59,6 +61,7 @@ footer {
     background-color: #2e7d32;
     color: white;
     padding: 16px;
+    border: 2px solid #FDFBD4;
     border-radius: 12px;
     box-shadow: 0 2px 6px rgba(17, 17, 17, 0.35);
 }
