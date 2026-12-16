@@ -1,5 +1,5 @@
 body {
-    background: linear-gradient(135deg, #b71c1c, #8B0000);
+    background: linear-gradient(135deg, #b71c1c, #8b0000);
     font-family: Arial, sans-serif;
     max-width: 600px;
     margin: 0 auto;
@@ -32,6 +32,7 @@ li {
     border-radius: 12px;
     box-shadow: 0 2px 6px rgba(14, 13, 13, 0.35);
     flex: 1 1 200px;
+    transition: transform 0.3s, box-shadow 0.3s;
 }
 
 .boton {
@@ -56,12 +57,19 @@ img {
     border-radius: 12px;
 }
 
+.logo {
+    width: 100%;
+    max-width: 450px;
+    display: block;
+    margin: 0 auto 20px;
+}
+
 header,
 footer {
     background-color: #2e7d32;
     color: white;
     padding: 16px;
-    border: 2px solid #FDFBD4;
+    border: 2px solid #fdfbd4;
     border-radius: 12px;
     box-shadow: 0 2px 6px rgba(17, 17, 17, 0.35);
 }
@@ -74,6 +82,14 @@ footer {
 @media (min-width: 900px) {
     body {
         max-width: 800px;
+    }
+
+}
+
+@media (hover: hover) {
+    li:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 8px 16px rgba(14, 13, 13, 0.45);
     }
 
 }
